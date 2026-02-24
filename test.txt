@@ -1,2 +1,3 @@
 Ai is good
 ai is bad
+test 3
